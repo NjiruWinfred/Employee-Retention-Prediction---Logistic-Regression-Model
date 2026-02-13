@@ -1,0 +1,43 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE specific files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Data files (can uncomment if you don't want to commit data)
+# *.csv
+# *.xlsx
+# *.xls
+
+# Model files
+*.pkl
+*.joblib
+*.h5
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Google Colab
+.colab/
+
+# Logs
+*.log
